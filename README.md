@@ -101,7 +101,7 @@ Review and update sudo rules monthly
 
 👨‍💻 Author
 
-Lakshya Borikar
+Durgesh kumar sahu
 B.Tech — Computer Science & Engineering
 Rungta College of Engineering
 📅 Submitted: November 2025
